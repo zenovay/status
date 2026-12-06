@@ -1,0 +1,73 @@
+{
+  "generatedAt": "2026-12-06T16:55:20.891Z",
+  "overall": "operational",
+  "states": {
+    "website": {
+      "state": "operational",
+      "reason": null,
+      "responseMs": 124,
+      "checkedAt": "2026-12-06T16:55:20.891Z"
+    },
+    "dashboard": {
+      "state": "operational",
+      "reason": null,
+      "responseMs": 82,
+      "checkedAt": "2026-12-06T16:55:20.891Z"
+    },
+    "sign-in": {
+      "state": "operational",
+      "reason": null,
+      "responseMs": 238,
+      "checkedAt": "2026-12-06T16:55:20.891Z"
+    },
+    "api": {
+      "state": "operational",
+      "reason": null,
+      "responseMs": 1153,
+      "checkedAt": "2026-12-06T16:55:20.891Z"
+    },
+    "sign-in-service": {
+      "state": "operational",
+      "reason": null,
+      "responseMs": null,
+      "checkedAt": "2026-12-06T16:55:20.891Z"
+    },
+    "account-database": {
+      "state": "operational",
+      "reason": null,
+      "responseMs": null,
+      "checkedAt": "2026-12-06T16:55:20.891Z"
+    },
+    "analytics-database": {
+      "state": "operational",
+      "reason": null,
+      "responseMs": null,
+      "checkedAt": "2026-12-06T16:55:20.891Z"
+    },
+    "tracking-script": {
+      "state": "operational",
+      "reason": null,
+      "responseMs": 77,
+      "checkedAt": "2026-12-06T16:55:20.891Z"
+    },
+    "docs": {
+      "state": "operational",
+      "reason": null,
+      "responseMs": 78,
+      "checkedAt": "2026-12-06T16:55:20.891Z"
+    },
+    "help": {
+      "state": "operational",
+      "reason": null,
+      "responseMs": 80,
+      "checkedAt": "2026-12-06T16:55:20.891Z"
+    },
+    "status-page": {
+      "state": "operational",
+      "reason": null,
+      "responseMs": 118,
+      "checkedAt": "2026-12-06T16:55:20.891Z"
+    }
+  },
+  "sourceCommit": "2bfe57291ab3c9c7af285e4410f412bbce858473"
+}
